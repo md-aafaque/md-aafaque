@@ -1,6 +1,6 @@
 **Full-stack & AI engineer:** TypeScript, Python, React/Next.js, Node.js, PostgreSQL, LLMs and RAG. Building local-first AI tools. B.Tech IT, 2026.
 
-**Portfolio:** [aafaque.vercel.app](https://aafaque.vercel.app) � **Resume:** [PDF](https://aafaque.vercel.app/resume/Md_Aafaque_Tabish_Resume.pdf)
+**Portfolio:** [aafaque.vercel.app](https://aafaque.vercel.app) · **Resume:** [PDF](https://aafaque.vercel.app/resume/Md_Aafaque_Tabish_Resume.pdf)
 
 ### Featured work
 
@@ -12,6 +12,6 @@
 - **[fintrack](https://github.com/md-aafaque/fintrack)** ([live demo](https://fintrack-live-demo.vercel.app)): a local LLM answers questions about your bank statements, 85% right on 40 held-out ones
 - **[DSSSB TGT CS practice](https://github.com/md-aafaque/dsssb-tgt-cs-prep)** ([live](https://dsssb-tgt-cs-prep.pages.dev)): mock tests for a teaching exam, with 1,778 questions from real papers
 
-**Open to:** SDE, full-stack and AI engineer roles · remote, Dubai, Delhi NCR
+**Open to:** SDE, full-stack and AI engineer roles Â· remote, Dubai, Delhi NCR
 
-**Contact:** [aafaque.tabish@gmail.com](mailto:aafaque.tabish@gmail.com) · [LinkedIn](https://linkedin.com/in/md-aafaque-tabish) � [Portfolio](https://aafaque.vercel.app)
+**Contact:** [aafaque.tabish@gmail.com](mailto:aafaque.tabish@gmail.com) Â· [LinkedIn](https://linkedin.com/in/md-aafaque-tabish) · [Portfolio](https://aafaque.vercel.app)
