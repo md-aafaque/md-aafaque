@@ -1,7 +1,10 @@
-**Full-stack engineer:** TypeScript, React/Next.js, Node.js, PostgreSQL. Building local-first AI tools. B.Tech IT, 2026.
+**Full-stack & AI engineer:** TypeScript, Python, React/Next.js, Node.js, PostgreSQL, LLMs and RAG. Building local-first AI tools. B.Tech IT, 2026.
+
+**Portfolio:** [aafaque.vercel.app](https://aafaque.vercel.app) · **Resume:** [PDF](https://aafaque.vercel.app/resume/Md_Aafaque_Tabish_Resume.pdf)
 
 ### Featured work
 
+- **HealVance Scribe AI** ([case study](https://aafaque.vercel.app/work/healvance-scribe-ai)): my internship. An AI scribe that turns a consultation recording and a prescription into a FHIR report the doctor verifies; I wrote 87% of its backend
 - **Treeify** ([live](https://treeifyai.vercel.app), private repo): family trees that relatives build together, with per-field privacy. I'm a co-founder
 - **[Imaginary Storage](https://github.com/imaginary-storage/NAS)**: self-hosted file storage, C backend and React frontend. B.Tech major project, team of 4
 - **[Jarwizz](https://github.com/md-aafaque/jarwizz)**: voice agent that runs on a laptop. A local LLM plans, and code decides what needs your approval
@@ -11,4 +14,4 @@
 
 **Open to:** SDE, full-stack and AI engineer roles Â· remote, Dubai, Delhi NCR
 
-**Contact:** [aafaque.tabish@gmail.com](mailto:aafaque.tabish@gmail.com) Â· [LinkedIn](https://linkedin.com/in/md-aafaque-tabish)
+**Contact:** [aafaque.tabish@gmail.com](mailto:aafaque.tabish@gmail.com) Â· [LinkedIn](https://linkedin.com/in/md-aafaque-tabish) · [Portfolio](https://aafaque.vercel.app)
